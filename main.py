@@ -20,8 +20,10 @@ while True:
     elif choix == "2":
         if not taches:
             print("Aucune tâche.")
-        for i, tache in enumerate(taches, start=1):
-            print(f"{i}. {tache}")
+        else:
+            for i, tache in enumerate(taches, start=1):
+                print(f"{i}. {tache}")
+        print("Nombre total de tâches :", len(taches))
 
     elif choix == "3":
         mot = input("Mot-clé : ").lower()
